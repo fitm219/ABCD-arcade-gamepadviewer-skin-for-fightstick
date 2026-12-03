@@ -118,3 +118,10 @@
     content: none !important;
     display: none !important;
 }
+
+
+/* Escala el logo dentro del boton, recortando solo los margenes transparentes. */
+.fight-stick .button.x {
+      background-size: 107% auto !important;
+      background-position: center 50% !important;
+}
