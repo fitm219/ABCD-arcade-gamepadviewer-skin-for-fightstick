@@ -125,3 +125,16 @@
       background-size: 107% auto !important;
       background-position: center 50% !important;
 }
+
+
+/* Capa blanca translucida al pulsar el boton A. */
+.fight-stick .button.x.pressed::after {
+      content: "" !important;
+      position: absolute !important;
+      z-index: 20 !important;
+      inset: 0 !important;
+      display: block !important;
+      border-radius: 50% !important;
+      background: rgba(255, 255, 255, 0.4) !important;
+      pointer-events: none !important;
+}
