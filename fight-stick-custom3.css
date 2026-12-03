@@ -101,3 +101,20 @@
 
 .fight-stick #fixed-stick-base { position:absolute; left:230px; top:239px; width:122px; height:122px; box-sizing:border-box; border:2px solid #777; border-radius:50%; background:#fff; z-index:0; pointer-events:none; }
 .fight-stick .fstick { z-index:1; }
+
+/* Imagen del boton A en GamepadViewer. */
+.fight-stick .button.x {
+    background-color: transparent !important;
+    background-image: url("https://raw.githubusercontent.com/fitm219/ABCD-arcade-gamepadviewer-skin-for-fightstick/main/Captura%20de%20pantalla%202026-12-03%20012137.png") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+.fight-stick .button.x::before,
+.fight-stick .button.x::after {
+    content: none !important;
+    display: none !important;
+}
