@@ -138,3 +138,59 @@
       background: rgba(255, 255, 255, 0.4) !important;
       pointer-events: none !important;
 }
+
+
+/* Imagenes personalizadas de B, C y D. */
+.fight-stick .button.y,
+.fight-stick .button.y.pressed,
+.fight-stick .bumper.right,
+.fight-stick .bumper.right.pressed,
+.fight-stick .button.a,
+.fight-stick .button.a.pressed {
+      background-color: transparent !important;
+      background-repeat: no-repeat !important;
+      background-position: center 50% !important;
+      background-size: 165% auto !important;
+      border: 0 !important;
+      border-radius: 50% !important;
+      box-shadow: none !important;
+      overflow: hidden;
+}
+
+.fight-stick .button.y,
+.fight-stick .button.y.pressed {
+      background-image: url("https://raw.githubusercontent.com/fitm219/ABCD-arcade-gamepadviewer-skin-for-fightstick/b7b6d9b3370ce395acae249ec96374e9265b539c/Dise%C3%B1o%20sin%20t%C3%ADtulo%20(6).png") !important;
+}
+
+.fight-stick .bumper.right,
+.fight-stick .bumper.right.pressed {
+      background-image: url("https://raw.githubusercontent.com/fitm219/ABCD-arcade-gamepadviewer-skin-for-fightstick/b7b6d9b3370ce395acae249ec96374e9265b539c/Dise%C3%B1o%20sin%20t%C3%ADtulo%20(7).png") !important;
+}
+
+.fight-stick .button.a,
+.fight-stick .button.a.pressed {
+      background-image: url("https://raw.githubusercontent.com/fitm219/ABCD-arcade-gamepadviewer-skin-for-fightstick/b7b6d9b3370ce395acae249ec96374e9265b539c/Dise%C3%B1o%20sin%20t%C3%ADtulo%20(8).png") !important;
+}
+
+.fight-stick .button.y::before,
+.fight-stick .button.y::after,
+.fight-stick .bumper.right::before,
+.fight-stick .bumper.right::after,
+.fight-stick .button.a::before,
+.fight-stick .button.a::after {
+      content: none !important;
+      display: none !important;
+}
+
+.fight-stick .button.y.pressed::after,
+.fight-stick .bumper.right.pressed::after,
+.fight-stick .button.a.pressed::after {
+      content: "" !important;
+      position: absolute !important;
+      z-index: 20 !important;
+      inset: 0 !important;
+      display: block !important;
+      border-radius: 50% !important;
+      background: rgba(255, 255, 255, 0.4) !important;
+      pointer-events: none !important;
+}
