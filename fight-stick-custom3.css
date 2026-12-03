@@ -216,3 +216,8 @@
 .fight-stick .button.a.pressed::after {
   inset: 4px !important;
 }
+
+.fight-stick .button.a,
+.fight-stick .button.a.pressed {
+  background-size: 190% auto !important;
+}
